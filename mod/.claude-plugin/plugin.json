@@ -1,0 +1,30 @@
+{
+  "name": "pixelband",
+  "version": "0.7.1",
+  "description": "Animated pixel art above your Claude Code prompt that reacts while Claude works: fourteen scenes (five sakura scenes, quest and lofi added in this fork), or your own image or GIF, and pixelband クエスト, an idle RPG grown from your turns. Zero tokens.",
+  "author": {
+    "name": "Furqan Khan"
+  },
+  "homepage": "https://github.com/furqan-khan07/pixelband",
+  "repository": "https://github.com/furqan-khan07/pixelband",
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "keywords": [
+    "mod",
+    "claude-mods",
+    "pixel-art",
+    "terminal",
+    "animation",
+    "gif",
+    "customization",
+    "function-hooks"
+  ],
+  "userConfig": {
+    "levelUpToast": {
+      "type": "boolean",
+      "title": "Level-up toasts (pixelband クエスト)",
+      "description": "Show a short toast when the hero levels up. You can change it later with /pixelband game toast on|off.",
+      "default": false
+    }
+  }
+}
